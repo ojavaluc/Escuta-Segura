@@ -1,0 +1,209 @@
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f4f9f4; 
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Utilitário para Esconder Elementos */
+.hidden {
+    display: none !important;
+}
+
+/* ----- VISÃO CAMUFLAGEM (Falso Site) ----- */
+#camuflagem-view {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fffaf0;
+    color: #5d4037;
+    cursor: pointer; /* Indica que a tela é clicável para voltar */
+}
+
+.fake-header {
+    background-color: #ffb300;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.fake-content {
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.fake-content ul {
+    margin: 15px 0 15px 20px;
+}
+
+.fake-tip {
+    margin-top: 50px;
+    font-size: 0.8rem;
+    color: #aaa;
+    text-align: center;
+}
+
+/* ----- APLICATIVO REAL ----- */
+#main-app {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar {
+    width: 100%;
+    background-color: #2e7d32; 
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+/* Botões da Navbar */
+.btn-sos {
+    background-color: #ffeb3b;
+    color: #d32f2f;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+}
+
+.btn-icon {
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 1.2rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-danger {
+    background-color: #d32f2f;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-danger:hover { background-color: #b71c1c; }
+.btn-icon:hover { background-color: rgba(255,255,255,0.2); }
+
+/* Animação do botão SOS */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Container Principal */
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 30px;
+    padding: 0 15px;
+}
+
+/* Cartões (Telas) */
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.card h2 { color: #2e7d32; margin-bottom: 15px; }
+.card p { margin-bottom: 25px; line-height: 1.5; color: #555; }
+.question-text { margin-bottom: 20px; color: #333; font-size: 1.1rem; }
+
+/* Botões Gerais */
+.btn-primary, .btn-secondary, .btn-option {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.btn-primary { background-color: #4caf50; color: white; }
+.btn-primary:hover { background-color: #388e3c; }
+
+.btn-secondary { background-color: #e0e0e0; color: #333; }
+.btn-secondary:hover { background-color: #bdbdbd; }
+
+.btn-option {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border: 2px solid #a5d6a7;
+}
+.btn-option:hover { background-color: #c8e6c9; }
+
+/* Cards de Oficinas */
+.workshop-card {
+    background-color: #f9fbe7;
+    border-left: 4px solid #afb42b;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: left;
+    border-radius: 4px;
+}
+.workshop-card h3 { color: #827717; margin-bottom: 5px; }
+.workshop-card p { margin-bottom: 10px; font-size: 0.9rem; }
+
+/* Formulário */
+.input-group { text-align: left; margin-bottom: 15px; }
+.input-group label { display: block; margin-bottom: 5px; font-weight: bold; color: #2e7d32; }
+.input-group input, .input-group select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+
+/* Alertas e Ícones */
+.alert-box {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ffebee;
+    color: #c62828 !important;
+    border-left: 4px solid #d32f2f;
+    border-radius: 4px;
+    text-align: left;
+    font-weight: bold;
+}
+.success-icon { font-size: 3rem; color: #4caf50; margin-bottom: 10px; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
